@@ -1,0 +1,71 @@
+@import url('https://fonts.cdnfonts.com/css/gilroy-bold');
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html,
+body{
+height: 100%;
+width: 100%;
+font-family: 'Gilroy-Regular', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main Card */
+.form-container {
+  width: 380px;
+  background: #ffffff;
+  padding: 24px 22px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Form layout */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 14px;
+  color: #555;
+  margin: 10px 0 6px;
+}
+
+input[type="text"] {
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: #000;
+}
+
+/* -------------------- */
+/* CATEGORY SECTION FIX */
+/* -------------------- */
+
+.tag-checkbox{
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,61 @@
+@import url("https://fonts.cdnfonts.com/css/gilroy-bold");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: "Gilroy", sans-serif;
+  /* background-color: black; */
+}
+
+#main {
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  /* background-color: #222; */
+}
+
+input {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.card {
+  max-width: 300px;
+  margin-top: 40px;
+  /* color: white; */
+  display: inline-block;
+  padding: 20px;
+  border: 1px solid #555;
+  border-radius: 10px;
+}
+
+.profile {
+  width: 40px;
+  height: 40px;
+  /* background-color: red; */
+  border-radius: 50%;
+  margin-bottom: 7px;
+  overflow: hidden;
+}
+
+.card h5 {
+  margin-top: 5px;
+}
+
+.card p {
+  font-size: 12px;
+  margin-top: 10px;
+  font-weight: 800;
+}
+
+.profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

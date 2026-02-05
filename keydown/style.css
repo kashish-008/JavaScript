@@ -1,0 +1,29 @@
+@import url('https://fonts.cdnfonts.com/css/gilroy-bold');
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html,
+body{
+height: 100%;
+width: 100%;
+font-family: 'Gilroy-light', sans-serif
+}
+
+#main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color:#222;
+    overflow-x: hidden;
+}
+
+h1{
+    color:#535353;
+    font-size: 15em;
+    user-select: none;
+}
